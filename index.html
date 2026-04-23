@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NFT Marketplace - Living Demo</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Work+Sans:wght@400;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="logo">
+            <i class="fas fa-store purple-txt"></i>
+            <span class="logo-name">NFT Marketplace</span>
+        </div>
+        <nav class="menu">
+            <a href="#">Marketplace</a>
+            <a href="#">Rankings</a>
+            <a href="#">Connect a wallet</a>
+            <button class="btn-signup"><i class="far fa-user"></i> Sign Up</button>
+        </nav>
+    </header>
+
+    <section class="hero-section">
+        <div class="hero-left">
+            <h1>Discover Digital Art & Collect NFTs</h1>
+            <p>A living demo of an NFT Marketplace, featuring random art generated for each section.</p>
+            <button class="btn-main"><i class="fas fa-rocket"></i> Get Started</button>
+            <div class="stats-row">
+                <div class="stat">
+                    <h3>240k+</h3>
+                    <p>Total Sale</p>
+                </div>
+                <div class="stat">
+                    <h3>100k+</h3>
+                    <p>Auctions</p>
+                </div>
+                <div class="stat">
+                    <h3>240k+</h3>
+                    <p>Artists</p>
+                </div>
+            </div>
+        </div>
+        <div class="hero-right">
+            <div class="main-card">
+                <div class="hero-random-img" id="heroMainImg"></div>
+                <div class="card-desc">
+                    <h5>Celestial Journey</h5>
+                    <div class="author" id="heroAuthor"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="trending-section">
+        <h2>Trending Collection</h2>
+        <p>Checkout Our Weekly Updated Trending Collection.</p>
+        <div class="t-grid">
+            <div class="t-item">
+                <div class="big-pic dynamic-collection-img"></div>
+                <div class="small-pics">
+                    <div class="dynamic-collection-img sub"></div>
+                    <div class="dynamic-collection-img sub"></div>
+                    <div class="more-tag">1025+</div>
+                </div>
+                <h4>DSGN Animals</h4>
+                <div class="author"><img src="https://robohash.org/MrFox.png?set=set4&size=40x40" class="ava"> MrFox
+                </div>
+            </div>
+            <div class="t-item">
+                <div class="big-pic dynamic-collection-img"></div>
+                <div class="small-pics">
+                    <div class="dynamic-collection-img sub"></div>
+                    <div class="dynamic-collection-img sub"></div>
+                    <div class="more-tag">812+</div>
+                </div>
+                <h4>Magic Mushrooms</h4>
+                <div class="author"><img src="https://robohash.org/Shroomie.png?set=set4&size=40x40" class="ava">
+                    Shroomie</div>
+            </div>
+            <div class="t-item">
+                <div class="big-pic dynamic-collection-img"></div>
+                <div class="small-pics">
+                    <div class="dynamic-collection-img sub"></div>
+                    <div class="dynamic-collection-img sub"></div>
+                    <div class="more-tag">550+</div>
+                </div>
+                <h4>Disco Machines</h4>
+                <div class="author"><img src="https://robohash.org/Robotica.png?set=set4&size=40x40" class="ava">
+                    Robotica</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="creators-section">
+        <div class="s-head">
+            <div>
+                <h2>Top Creators</h2>
+                <p>Checkout Top Rated Creators On The NFT Marketplace</p>
+            </div>
+            <button class="btn-outline"><i class="fas fa-rocket"></i> View Rankings</button>
+        </div>
+        <div class="creators-grid" id="creatorsContainer">
+        </div>
+    </section>
+
+    <section class="cat-section">
+        <h2>Browse Categories</h2>
+        <div class="cat-grid">
+            <div class="cat-card">
+                <div class="cat-icon-box art dynamic-cat-bg"><i class="fas fa-paint-brush"></i></div>
+                <div class="cat-label">Art</div>
+            </div>
+            <div class="cat-card">
+                <div class="cat-icon-box music dynamic-cat-bg"><i class="fas fa-music"></i></div>
+                <div class="cat-label">Music</div>
+            </div>
+            <div class="cat-card">
+                <div class="cat-icon-box photo dynamic-cat-bg"><i class="fas fa-camera"></i></div>
+                <div class="cat-label">Photography</div>
+            </div>
+            <div class="cat-card">
+                <div class="cat-icon-box sport dynamic-cat-bg"><i class="fas fa-basketball-ball"></i></div>
+                <div class="cat-label">Sport</div>
+            </div>
+        </div>
+    </section>
+
+    <div class="big-banner dynamic-banner-bg" id="auctionBanner">
+        <div class="banner-inner">
+            <div class="b-text">
+                <div class="author-tag"><img src="mashroms.webp" class="ava">
+                    Shroomie</div>
+                <h1>Magic Mushrooms</h1>
+                <button class="btn-white"><i class="far fa-eye"></i> See NFT</button>
+            </div>
+            <div class="b-timer">
+                <p>Auction ends in:</p>
+                <div class="timer-nums" id="timer">
+                    <div><span id="h">59</span>H</div>
+                    <div><span id="m">59</span>M</div>
+                    <div><span id="s">59</span>S</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <section class="how-it-works">
+        <h2>How it works</h2>
+        <p>Find out how to get started</p>
+        <div class="steps-grid">
+            <div class="step-card">
+                <img src="https://source.unsplash.com/random/150x150?setup,wallet,crypto" alt="Wallet">
+                <h3>Setup Your Wallet</h3>
+                <p>Set up your wallet of choice. Connect it to the Animarket by clicking the wallet icon.</p>
+            </div>
+            <div class="step-card">
+                <img src="https://source.unsplash.com/random/150x150?collection,nft,art" alt="Collection">
+                <h3>Create Collection</h3>
+                <p>Upload your work and setup your collection. Add a description, social links and floor price.</p>
+            </div>
+            <div class="step-card">
+                <img src="https://source.unsplash.com/random/150x150?earn,money,crypto" alt="Earning">
+                <h3>Start Earning</h3>
+                <p>Choose between auctions and fixed-price listings. Start earning by selling your NFTs.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="f-container">
+            <div class="f-col">
+                <div class="logo"><i class="fas fa-store purple-txt"></i> <span>NFT Marketplace</span></div>
+                <p>NFT marketplace UI created with Anima for Figma.</p>
+                <p>Join our community</p>
+                <div class="socials">
+                    <i class="fab fa-discord"></i> <i class="fab fa-youtube"></i> <i class="fab fa-twitter"></i>
+                </div>
+            </div>
+            <div class="f-col explore-links">
+                <h3>Explore</h3>
+                <a href="#">Marketplace</a>
+                <a href="#">Rankings</a>
+                <a href="#">Connect a wallet</a>
+            </div>
+            <div class="f-col">
+                <h3>Join Our Weekly Digest</h3>
+                <p>Get exclusive promotions & updates straight to your inbox.</p>
+                <div class="sub-box">
+                    <input type="email" id="userEmail" placeholder="Enter your email here">
+                    <button id="btnSubscribe">Subscribe</button>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
